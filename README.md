@@ -1,0 +1,2 @@
+# rs
+CLI DNS Resolver
